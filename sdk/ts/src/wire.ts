@@ -4927,6 +4927,10 @@ export interface ConnectorOutboundPrepareResult {
    * re-probe peer connectors in a second prepare phase.
    */
   canonical_target?: string;
+  /**
+   * Optional concise single-line preview of the replied-to message when reply_to was verified in this conversation.
+   */
+  reply_preview?: string;
 }
 
 /**
